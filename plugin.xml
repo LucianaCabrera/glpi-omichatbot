@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <name>Omi Chatbot</name>
+  <key>omichatbot</key>
+  <state>stable</state>
+  <logo>https://raw.githubusercontent.com/LucianaCabrera/glpi-omichatbot/main/logo.png</logo>
+  <description>
+    <short>
+      <en>AI assistant (Omi) inside GLPI that guides users through the ticket category tree and creates tickets.</en>
+      <es>Asistente de IA (Omi) dentro de GLPI que guia al usuario por el arbol de categorias y crea tickets.</es>
+    </short>
+    <long>
+      <en>Private plugin for Omint. Chat widget available in every GLPI module. Classifies free text into ITIL categories using Azure OpenAI (called from the server), creates real tickets with the logged-in user as requester and stores the conversation history.</en>
+      <es>Plugin privado de Omint. Widget de chat disponible en todos los modulos de GLPI. Clasifica texto libre en categorias ITIL con Azure OpenAI (llamado desde el servidor), crea tickets reales con el usuario logueado como solicitante y guarda el historial de conversaciones.</es>
+    </long>
+  </description>
+  <homepage>https://github.com/LucianaCabrera/glpi-omichatbot</homepage>
+  <issues>https://github.com/LucianaCabrera/glpi-omichatbot/issues</issues>
+  <readme>https://github.com/LucianaCabrera/glpi-omichatbot</readme>
+  <authors>
+    <author>Omint TI</author>
+  </authors>
+  <versions>
+    <version>
+      <num>1.2.0</num>
+      <compatibility>~11.0.0</compatibility>
+      <download_url>https://github.com/LucianaCabrera/glpi-omichatbot/releases/download/v1.2.0/omichatbot-1.2.0.tar.gz</download_url>
+    </version>
+  </versions>
+  <langs>
+    <lang>es_AR</lang>
+  </langs>
+  <license>GPL v2+</license>
+  <tags>
+    <es>
+      <tag>chatbot</tag>
+      <tag>ia</tag>
+      <tag>tickets</tag>
+    </es>
+  </tags>
+</root>
